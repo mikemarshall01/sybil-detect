@@ -1,0 +1,23 @@
+# environments
+.venv/
+__pycache__/
+*.pyc
+
+# secrets
+.env
+
+# cached market data is normally re-fetched and never committed...
+
+
+
+# ...EXCEPT the pinned example snapshots and the public label list, which are
+# committed on purpose so the notebook is reproducible (and runs offline):
+!data/example_*.parquet
+!data/eliminated_sybil_addresses.csv
+!data/.gitkeep
+
+# jupyter
+.ipynb_checkpoints/
+
+# committed on purpose: assets/*.png (so charts render in the README without running),
+# and the executed notebooks/*.ipynb (so GitHub shows the output inline).
