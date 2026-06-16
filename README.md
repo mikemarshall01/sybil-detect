@@ -11,6 +11,17 @@ Built on free public JSON-RPC endpoints with **no API key required**, and shippe
 pinned data snapshots so every number reproduces exactly, even offline. Part of a wider
 crypto-quant handbook.
 
+## About
+
+This notebook began as my own notes while I taught myself on-chain Sybil and abuse
+detection, turning raw Ethereum transfer logs into per-wallet behavioural fingerprints. I
+have tidied and organised it and put it online freely, in the hope that it is useful to
+others working through the same concepts. The emphasis is on explaining the ideas clearly,
+on free and public data. This is educational and illustrative work rather than production
+code or formal research, and any figures are there to illustrate the method rather than to
+report results. It is freely available under the MIT licence. Feedback and corrections are
+welcome. Provided as is, for educational use, with no warranty.
+
 ---
 
 ## What you will learn
@@ -88,6 +99,10 @@ jupyter notebook notebooks/01_sybil_wallet_clustering.ipynb
 jupytext --to notebook notebooks/01_sybil_wallet_clustering.py
 jupyter nbconvert --to notebook --execute --inplace notebooks/01_sybil_wallet_clustering.ipynb
 ```
+
+### Optional Etherscan key
+
+This runs **keyless** on committed on-chain data fixtures (the transfer window and the eliminated-Sybil list are committed as files). One optional enrichment cell uses an `ETHERSCAN_API_KEY` to pull a few wallets' lifetime histories; without a key that cell is skipped and nothing downstream depends on it. To run it, get a free key at [etherscan.io/apis](https://etherscan.io/apis), copy `.env.example` to `.env`, set the key, and export it before launching Jupyter.
 
 ## Structure
 
