@@ -48,7 +48,7 @@ honest interpretation.
 The notebook profiles every active wallet in a pinned three-hour window of USDT
 transfers (~160k transfers, ~58k wallets seen, ~8k active enough to feature). DBSCAN
 surfaces genuine behavioural cliques, including a micro-cluster of six wallets with
-identical zero-value transfer patterns (the address-poisoning signature). The
+identical zero-value transfer patterns, the behavioural-clone shape that address-poisoning scripts also produce. The
 case-control evaluation against the public label list reaches **average precision 0.71
 versus a 0.50 chance baseline** with era-matched controls, using just two keyless
 features (lifetime nonce, residual balance); the same detector scores 0.56 against
@@ -75,7 +75,7 @@ worth at realistic deployment prevalences.
   (the original repository has been taken down; community mirrors remain). Used for
   education and evaluation only.
 - **Snapshots:** the fetched transfer window and wallet snapshots are cached as
-  Parquet and **committed**, so the notebook runs offline and reproduces exactly.
+  Parquet and **committed**, so the notebook runs keyless and reproduces exactly from the committed snapshots.
   Delete `data/example_*.parquet` to pull a fresh window.
 
 ## Run it

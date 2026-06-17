@@ -6,7 +6,7 @@ __pycache__/
 # secrets
 .env
 
-# cached market data is normally re-fetched and never committed...
+# cached market data is normally re-fetched and not committed by default...
 
 
 

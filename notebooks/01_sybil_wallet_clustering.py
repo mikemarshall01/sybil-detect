@@ -13,6 +13,8 @@
 # ---
 
 # %% [markdown]
+# *Educational notes, tidied and shared freely. Illustrative, not production.*
+#
 # # On-Chain Sybil Detection: Behavioural Wallet Clustering
 #
 # **One person pretending to be hundreds leaves fingerprints, because hundreds of
@@ -1838,7 +1840,7 @@ except Exception as e:                            # noqa: BLE001 - optional cell
 #
 # ### 7.6 Graph-based and funding-tree features (a sketch)
 #
-# The sections above cluster on per-wallet behaviour. Production-quality Sybil detection
+# The sections above cluster on per-wallet behaviour. A fuller Sybil-detection pipeline
 # adds a second, harder-to-fake layer: **who funded whom**. When one operator boots up ten
 # thousand wallets, they all need seed ETH for gas. That seed typically flows from one or a
 # handful of source addresses through a funding tree: a directed graph where A sends ETH to
